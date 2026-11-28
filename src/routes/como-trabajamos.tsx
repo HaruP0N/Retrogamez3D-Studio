@@ -66,25 +66,13 @@ const FAQ = [
 function Como() {
   return (
     <div className="mx-auto max-w-6xl px-5 py-20">
-      <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-border pb-8">
+      <div className="border-b border-border pb-8">
         <div>
           <p className="font-mono text-xs uppercase tracking-[0.3em] text-primary">// Proceso del Taller</p>
           <h1 className="mt-3 text-4xl font-bold md:text-6xl">Cómo trabajamos</h1>
           <p className="mt-3 text-lg text-muted-foreground max-w-2xl">
             Desde el archivo digital hasta la pieza en tus manos: así opera el equipo de RetroGamez3D.
           </p>
-        </div>
-
-        {/* Mascot Team pill badge */}
-        <div className="flex items-center gap-3 rounded-full border border-primary/30 bg-primary/5 px-4 py-2 self-start md:self-auto">
-          <div className="flex -space-x-2">
-            <img src="/mascotas/ethan_head.png" alt="Ethan" className="h-8 w-8 rounded-full border-2 border-background object-cover bg-card" />
-            <img src="/mascotas/kuro_head.png" alt="Kuro" className="h-8 w-8 rounded-full border-2 border-background object-cover bg-card" />
-          </div>
-          <div className="font-mono text-xs">
-            <span className="font-bold text-foreground">Equipo Oficial</span>
-            <span className="block text-[10px] text-primary">Ethan & Kuro</span>
-          </div>
         </div>
       </div>
 
