@@ -213,19 +213,19 @@ function RootComponent() {
         </div>
       </footer>
 
-      {/* Botón flotante permanente a Instagram (mientras se configura WhatsApp) */}
+      {/* Botón flotante permanente de WhatsApp */}
       <a
-        href="https://ig.me/m/retrogamez3d"
+        href={waLink("¡Hola! Quiero hacer una consulta sobre una impresión 3D en RetroGamez3D 🎮")}
         target="_blank"
         rel="noopener noreferrer"
-        className="fixed bottom-6 right-6 z-50 flex h-13 w-13 items-center justify-center rounded-full bg-gradient-to-tr from-amber-600 via-rose-600 to-purple-600 text-white shadow-[0_4px_24px_rgba(225,48,108,0.4)] transition-all duration-300 hover:scale-110 active:scale-95"
-        title="Enviar mensaje por Instagram (@retrogamez3d)"
-        aria-label="Contactar por Instagram"
+        className="fixed bottom-6 right-6 z-50 flex h-13 w-13 items-center justify-center rounded-full bg-emerald-500 text-white shadow-[0_4px_24px_rgba(16,185,129,0.45)] transition-all duration-300 hover:scale-110 hover:bg-emerald-400 active:scale-95"
+        title="Hablar por WhatsApp con RetroGamez3D"
+        aria-label="Contactar por WhatsApp"
       >
-        <Instagram size={24} className="stroke-[2.2]" />
+        <MessageCircle size={26} className="fill-white/20 stroke-[2.2]" />
         <span className="absolute -top-1 -right-1 flex h-3.5 w-3.5">
-          <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-rose-400 opacity-75"></span>
-          <span className="relative inline-flex h-3.5 w-3.5 rounded-full bg-rose-300"></span>
+          <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75"></span>
+          <span className="relative inline-flex h-3.5 w-3.5 rounded-full bg-emerald-300"></span>
         </span>
       </a>
 

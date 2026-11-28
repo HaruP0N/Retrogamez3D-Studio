@@ -1,7 +1,7 @@
 export const SITE = {
   name: "RetroGamez3D",
-  whatsapp: "56912345678",
-  whatsappLabel: "+56 9 1234 5678",
+  whatsapp: "56936431454",
+  whatsappLabel: "+56 9 3643 1454",
   instagram: "retrogamez3d",
   email: "contacto@retrogamez3d.cl",
 };
