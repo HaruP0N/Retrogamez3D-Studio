@@ -59,7 +59,6 @@ const MATERIALES = MATERIALS.map((material) => [
 
 const FAQ = [
   ["¿No tengo archivo 3D, igual pueden ayudarme?", "¡Por supuesto! Si tienes una idea, fotos de referencia o medidas, te ayudamos a buscar un modelo compatible o te orientamos para diseñarlo."],
-  ["¿Qué tamaño máximo imprimen?", "Nuestras impresoras admiten piezas continuas de hasta 25 × 25 × 25 cm. Para modelos más grandes (cascos, espadas, bustos), los imprimimos por partes con encastres perfectos."],
   ["¿Hacen envíos a todo Chile?", "Sí, realizamos envíos a todo el país vía Starken, Blue Express o Chilexpress, con embalaje acolchado especial para figuras frágiles."],
   ["¿Qué colores tienen disponibles?", "Contamos con una amplia variedad de colores en stock (negro mate, blanco seda, rojo, azul, dorado, etc.). Puedes consultarnos por el tono exacto que quieras."],
 ];
@@ -108,10 +107,6 @@ function Como() {
                 <h2 className="mt-2 text-lg font-bold text-foreground">{p.t}</h2>
                 <p className="mt-2 text-xs leading-relaxed text-muted-foreground">{p.d}</p>
               </div>
-            </div>
-
-            <div className="mt-5 border-t border-border/40 pt-3 font-mono text-[11px] text-muted-foreground">
-              🐾 A cargo de: <strong className="text-foreground">{p.mascot}</strong>
             </div>
           </div>
         ))}
