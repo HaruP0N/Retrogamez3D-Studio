@@ -21,34 +21,30 @@ const PASOS = [
   {
     n: "01",
     t: "Nos cuentas tu idea",
-    d: "Envías tu archivo 3D (STL, OBJ, 3MF) o nos describes lo que buscas por nuestro formulario o WhatsApp.",
-    img: "/mascotas/ethan_pixel.png",
-    mascot: "Ethan",
-    role: "Recepción",
+    d: "Envías tu archivo 3D (STL, OBJ, 3MF) o nos describes lo que buscas por nuestro formulario o Instagram.",
+    img: "/pasos/paso-1.jpg",
+    alt: "Ethan en su estación de trabajo recibiendo proyectos y planos 3D",
   },
   {
     n: "02",
     t: "Kuro revisa y optimiza",
     d: "Kuro analiza la geometría, corrige mallas y configura el laminado (slicing) para máxima resistencia y detalle.",
-    img: "/mascotas/kuro_head.png",
-    mascot: "Kuro",
-    role: "Modelado & Slicing",
+    img: "/pasos/paso-2.jpg",
+    alt: "Kuro preparando el modelo 3D digital en su laptop",
   },
   {
     n: "03",
     t: "Ethan calibra e imprime",
     d: "Ethan selecciona la bobina de filamento adecuada, nivela la cama e inicia la fabricación capa por capa.",
-    img: "/mascotas/ethan_head.png",
-    mascot: "Ethan",
-    role: "Técnico de Taller",
+    img: "/pasos/paso-3.jpg",
+    alt: "Ethan operando la impresora 3D en el taller",
   },
   {
     n: "04",
     t: "Control de Calidad y Entrega",
     d: "Inspeccionamos cada detalle, retiramos soportes con precisión y despachamos tu pedido con tarjeta de calidad.",
-    img: "/mascotas/kuro_pixel.png",
-    mascot: "Ethan & Kuro",
-    role: "Inspección Final",
+    img: "/pasos/paso-4.jpg",
+    alt: "Ethan y Kuro con el paquete terminado y aprobado en el taller",
   },
 ];
 
@@ -76,27 +72,34 @@ function Como() {
         </div>
       </div>
 
-      {/* Step Cards with Mascot Integrations */}
-      <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      {/* 2x2 Grid de Pasos según el bosquejo */}
+      <div className="mt-12 grid gap-8 md:grid-cols-2">
         {PASOS.map((p) => (
-          <div key={p.n} className="group relative flex flex-col justify-between rounded-sm border border-border bg-card p-6 transition-colors hover:border-primary/60">
-            <div>
-              <div className="flex items-center justify-between">
-                <span className="font-mono text-3xl font-extrabold text-primary">{p.n}</span>
-                <div className="relative h-12 w-12 overflow-hidden rounded-md border border-border/60 bg-muted/30 p-1 group-hover:border-primary/40 transition-colors">
-                  <img src={p.img} alt={p.mascot} className="h-full w-full object-contain" />
-                </div>
-              </div>
-
-              <div className="mt-4">
-                <span className="inline-block rounded-sm bg-accent/80 px-2 py-0.5 font-mono text-[10px] font-semibold text-primary uppercase tracking-wider">
-                  {p.role}
-                </span>
-                <h2 className="mt-2 text-lg font-bold text-foreground">{p.t}</h2>
-                <p className="mt-2 text-xs leading-relaxed text-muted-foreground">{p.d}</p>
+          <article key={p.n} className="group flex flex-col">
+            {/* Contenedor de la Imagen con Badge numérico */}
+            <div className="relative overflow-hidden rounded-md border border-border bg-card transition-all duration-300 group-hover:border-primary/70 group-hover:shadow-[0_8px_30px_rgba(249,115,22,0.15)]">
+              <img
+                src={p.img}
+                alt={p.alt}
+                loading="lazy"
+                className="aspect-[2/1] w-full object-cover transition-transform duration-500 group-hover:scale-105"
+              />
+              {/* Badge 01, 02, 03, 04 en esquina superior izquierda */}
+              <div className="absolute left-3.5 top-3.5 flex items-center justify-center rounded-sm bg-background/90 px-2.5 py-1 font-mono text-sm font-extrabold text-primary shadow backdrop-blur-md border border-border/80">
+                {p.n}
               </div>
             </div>
-          </div>
+
+            {/* Texto debajo de la imagen */}
+            <div className="mt-4 px-1">
+              <h2 className="text-xl font-bold tracking-tight text-foreground transition-colors group-hover:text-primary">
+                {p.t}
+              </h2>
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                {p.d}
+              </p>
+            </div>
+          </article>
         ))}
       </div>
 
